@@ -1,0 +1,20 @@
+# AI Agents, Tools & Automation
+
+## Project Name
+AI Personal Assistant Agent
+
+## Description
+This project demonstrates a simple AI Agent
+that understands user tasks, decides actions,
+uses tools and returns results.
+
+## Features
+- Task Understanding
+- Decision Making
+- Tool Calling
+- Result Processing
+- User Response
+
+## Technology
+- Python
+- AI Agent Concepts
